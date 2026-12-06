@@ -1,0 +1,53 @@
+
+<typingMaster>
+    <website>
+        <name>Typing Master</name>
+        <purpose>Keyboard Learning and Typing Practice</purpose>
+        <version>1.0</version>
+    </website>
+
+    <lessons>
+        <lesson id="1">
+            <title>Home Row Keys</title>
+            <level>Beginner</level>
+            <description>Practice ASDF and JKL keys.</description>
+            <duration>10 minutes</duration>
+        </lesson>
+
+        <lesson id="2">
+            <title>Top Row Keys</title>
+            <level>Beginner</level>
+            <description>Learn QWERTY and UIOP keys.</description>
+            <duration>15 minutes</duration>
+        </lesson>
+
+        <lesson id="3">
+            <title>Bottom Row Keys</title>
+            <level>Intermediate</level>
+            <description>Practice ZXCV and BNM keys.</description>
+            <duration>15 minutes</duration>
+        </lesson>
+
+        <lesson id="4">
+            <title>Word Practice</title>
+            <level>Intermediate</level>
+            <description>Practice commonly used words.</description>
+            <duration>20 minutes</duration>
+        </lesson>
+
+        <lesson id="5">
+            <title>Speed Practice</title>
+            <level>Advanced</level>
+            <description>Improve typing speed and accuracy.</description>
+            <duration>20 minutes</duration>
+        </lesson>
+
+        <lesson id="6">
+            <title>Paragraph Practice</title>
+            <level>Advanced</level>
+            <description>Practice complete paragraphs.</description>
+            <duration>25 minutes</duration>
+        </lesson>
+    </lessons>
+</typingMaster>
+
