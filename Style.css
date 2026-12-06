@@ -1,0 +1,332 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #101827;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+section {
+    padding: 45px 0;
+}
+
+h1, h2, h3 {
+    margin-bottom: 15px;
+}
+
+p {
+    color: #AAB8CA;
+}
+
+/* NAVBAR - FLEXBOX */
+
+.navbar {
+    background: #1D2A3D;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #4ADE80;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #4ADE80;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #16A36A;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0F8052;
+    transform: translateY(-2px);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 370px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #4ADE80;
+}
+
+.hero p {
+    max-width: 650px;
+}
+
+/* CARDS - FLEXBOX */
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #1D2A3D;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1 1 230px;
+    max-width: 350px;
+    border: 1px solid #304057;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #16A36A;
+}
+
+/* KEYBOARD */
+
+.keyboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 25px auto;
+    max-width: 750px;
+}
+
+.key {
+    background: #26364D;
+    color: white;
+    border: 1px solid #4B607C;
+    border-radius: 6px;
+    min-width: 42px;
+    height: 45px;
+    cursor: pointer;
+}
+
+.key:hover,
+.key.selected {
+    background: #16A36A;
+}
+
+/* FORMS */
+
+form {
+    max-width: 500px;
+    margin: 25px auto;
+    background: #1D2A3D;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    background: #101827;
+    color: white;
+    border: 1px solid #42516A;
+    border-radius: 6px;
+}
+
+label {
+    display: block;
+    color: #DCE6F2;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+#formMessage {
+    margin-top: 12px;
+}
+
+/* TYPING TEST */
+
+.test-box {
+    background: #1D2A3D;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 750px;
+    margin: 25px auto;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.stat {
+    background: #26364D;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1 1 120px;
+}
+
+.stat h3 {
+    color: #4ADE80;
+}
+
+#typingText {
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.correct {
+    color: #4ADE80;
+}
+
+.incorrect {
+    color: #FF7070;
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+    background: #1D2A3D;
+    padding: 22px;
+    text-align: center;
+    margin-top: 35px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .container {
+        width: 94%;
+    }
+}
+
+/* TYPING TEST IMPROVEMENTS */
+
+.test-box {
+    background: #1D2A3D;
+    border: 1px solid #304057;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 850px;
+    margin: 20px auto;
+}
+
+#typingText {
+    background: #101827;
+    padding: 20px;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 19px;
+    line-height: 2;
+    margin: 20px 0;
+    min-height: 90px;
+}
+
+#typingInput {
+    width: 100%;
+    height: 130px;
+    resize: none;
+    background: #101827;
+    color: #ffffff;
+    border: 2px solid #42516A;
+    padding: 15px;
+    font-size: 17px;
+    border-radius: 8px;
+}
+
+#typingInput:focus {
+    outline: none;
+    border-color: #16A36A;
+}
+
+#typingInput:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.correct {
+    color: #4ADE80;
+}
+
+.incorrect {
+    color: #FF7070;
+    text-decoration: underline;
+}
+
+#testMessage {
+    margin-top: 20px;
+    font-weight: bold;
+}
