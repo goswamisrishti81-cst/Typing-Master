@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Typing Master - Typing Test</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">⌨ Typing Master</div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="keyboard.html">Keyboard</a></li>
+
+            <li><a href="lessons.html">Lessons</a></li>
+
+            <li><a class="active" href="test.html">Typing Test</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- TYPING TEST -->
+
+    <section class="container">
+
+        <div class="hero">
+
+            <h1>60 Seconds Typing Test</h1>
+
+            <p>
+                Test your typing speed and accuracy.
+                Type the given paragraph before the timer ends.
+            </p>
+
+        </div>
+
+
+        <div class="test-box">
+
+            <!-- STATISTICS -->
+
+            <div class="stats">
+
+                <div class="stat">
+
+                    <h3 id="timer">60</h3>
+
+                    <p>Time Left</p>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <h3 id="wpm">0</h3>
+
+                    <p>WPM</p>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <h3 id="accuracy">100%</h3>
+
+                    <p>Accuracy</p>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <h3 id="bestScore">0</h3>
+
+                    <p>Best WPM</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- SAMPLE TEXT -->
+
+            <h3>Type the following paragraph:</h3>
+
+            <p id="typingText"></p>
+
+
+            <!-- TYPING AREA -->
+
+            <textarea
+                id="typingInput"
+                placeholder="Start typing here..."
+                autocomplete="off"
+                spellcheck="false"
+            ></textarea>
+
+
+            <!-- CHARACTER COUNT -->
+
+            <div class="stats">
+
+                <div class="stat">
+
+                    <h3 id="correctCount">0</h3>
+
+                    <p>Correct Characters</p>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <h3 id="incorrectCount">0</h3>
+
+                    <p>Incorrect Characters</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- BUTTON -->
+
+            <button class="btn" id="restartBtn">
+
+                Restart Test
+
+            </button>
+
+
+            <p id="testMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Typing Master | Learn. Practice. Improve.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
